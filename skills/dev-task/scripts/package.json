@@ -1,0 +1,7 @@
+{
+  "name": "dev-task-browser",
+  "private": true,
+  "type": "module",
+  "description": "Browser tooling for the dev-task skill, so it works in projects without Playwright.",
+  "dependencies": { "playwright-core": "1.61.1" }
+}
